@@ -12,7 +12,7 @@ Copyright © 2026 SCANET Inc. All Rights Reserved.
 - 削除しても履歴に残るため、機密情報・個人情報・顧客情報は置かない
 - 変更はプルリクエストで行う
 - 長期ブランチは master のみ。作業ブランチ（例: feat/add-xxx）から master へのPRで変更する。main / dev / develop / next は作成できない
-- ファイルはプロダクトごとのフォルダに置く（例: coa-la/icon.png）。公開URLは https://assets.scanet.app/ の後ろにパスを続けたもの
+- ファイルはプロダクトごとのフォルダに置く（例: coa-la/icon.png）。サイト共通の favicon.ico は例外としてルート直下に置く。公開URLは https://assets.scanet.app/ の後ろにパスを続けたもの
 
 ## 運用メモ
 
